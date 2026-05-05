@@ -1,0 +1,13 @@
+# Môi trường (nơi chứa API Key, mật khẩu)
+.env
+.env.*
+!.env.example
+
+# Cấu hình cục bộ của Claude
+CLAUDE.local.md
+.claude/
+
+# Ignore node_modules hoặc Python cache nếu có
+node_modules/
+__pycache__/
+*.pyc
